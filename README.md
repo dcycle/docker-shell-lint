@@ -27,3 +27,5 @@ Resources
 -----
 
  * [This image on Docker.io](https://hub.docker.com/r/dcycle/shell-lint/)
+
+This is a random string to trigger rebuilding: D3719779-9F3C-4850-AE35-FC67E39B4C5B
